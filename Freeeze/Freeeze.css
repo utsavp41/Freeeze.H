@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: rgb(230, 231, 233);
+}
+
+.navbar {
+    width: 100%;
+    height: 70px;
+    background: #dcdcdc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #5a6d7c;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-family: Times New Roman;
+
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #7a7a7a;
+    font-size: 16px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: black;
+}
+
+.icon {
+    font-size: 20px;
+}
+
+.header-section {
+    width: 100%;
+    height: 120px;
+    background: rgb(238, 235, 236);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 120px;
+}
+
+.brand-logo img {
+    width: 150px;
+    height: auto;
+    margin-left: 30px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 80px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #7a6b74;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active-link {
+    color: #ff2c74;
+}
+
+.icecream-section {
+    width: 100%;
+    height: 300px;
+    background: #eceaea;
+}
+
+.icecream-box img {
+    width: 100%;
+    height: auto;
+}
+
+.c {
+    position: relative;
+    margin-bottom: 100px;
+}
+
+.pink-circle {
+    background: rgb(202, 49, 91);
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    box-shadow: -10px 5px 0px rgb(200, 193, 13);
+    position: absolute;
+    right: 300px;
+    top: 250px
+}
+
+.pink-circle h2 {
+    width: 100%;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    line-height: 30px;
+    color: #ffffff;
+    font-family: quicksand-bold-webfont;
+
+}
+
+.product-section {
+    width: 100%;
+    height: 450px;
+    background: #efeded;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 120px;
+    overflow: hidden;
+    margin-top: 400px;
+}
+
+.product-content {
+    width: 50%;
+}
+
+.small-heading {
+    font-size: 20px;
+    color: #7d6760;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.main-heading {
+    font-size: 30px;
+    color: #e91e63;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.description {
+    font-size: 18px;
+    color: #7d6760;
+    line-height: 1.8;
+}
+
+.description a {
+    color: #7d6760;
+}
+
+.product-image {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+}
+
+.product-image img {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 100px;
+}
+
+.menu-section {
+    width: 100%;
+    background: #c7c400;
+    padding: 50px 20px;
+}
+
+
+.menu-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+.menu-box {
+    width: 220px;
+    text-align: center;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-box:hover {
+    transform: translateY(-10px);
+}
+
+
+.menu-box i {
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+
+.menu-box h2 {
+    font-size: 20px;
+    font-weight: normal;
+    text-transform: uppercase;
+}
+
+footer {
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(203, 51, 98);
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.social-icons a {
+    width: 45px;
+    height: 45px;
+    background: white;
+    color: #cc2d67;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    font-size: 15px;
+    transform: translateY(-5px);
+    background: #f3f3f3;
+}
+
+.copyright {
+    color: white;
+    font-size: 15px;
+    text-align: center;
+}
